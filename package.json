@@ -1,0 +1,65 @@
+{
+  "name": "@torredeveloper-br/torresign",
+  "version": "1.0.0-beta.1",
+  "description": "Editor visual de documentos A4 para React — biblioteca de componentes TorreDeveloper",
+  "author": "Wander Lucio Torre Chagas",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "main": "dist/torresign.umd.js",
+  "module": "dist/torresign.es.js",
+  "exports": {
+    ".": {
+      "import": "./dist/torresign.es.js",
+      "require": "./dist/torresign.umd.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE.md",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint ."
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.9.0",
+    "@tailwindcss/vite": "^4.2.1",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "eslint": "^9.9.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "eslint-plugin-react-refresh": "^0.4.11",
+    "globals": "^15.9.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^4.2.1",
+    "vite": "^7.3.1"
+  },
+  "keywords": [
+    "react",
+    "document-editor",
+    "canvas",
+    "drag-drop",
+    "torredeveloper",
+    "a4",
+    "layout-editor",
+    "form-builder",
+    "document-template",
+    "visual-editor"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/torredeveloper/torresign.git"
+  },
+  "homepage": "https://torredeveloper.dev/torresign"
+}

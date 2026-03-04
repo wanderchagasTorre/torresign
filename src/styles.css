@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gib-off-white:   #f5f5f0;
+  --color-gib-olive-light: #e8edc4;
+  --color-gib-olive-dark:  #5a6844;
+  --color-gib-purple-dark: #6b4b6e;
+}
+
+@layer utilities {
+  .section-title { color: #5a6844; font-weight: 700; }
+  .btn-primary {
+    background-color: #6b4b6e;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .btn-primary:hover { background-color: #5a3d5c; }
+  .btn-outline {
+    background-color: transparent;
+    color: #6b4b6e;
+    border: 1px solid #6b4b6e;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .btn-outline:hover { background-color: #f0e8f0; }
+  .loading {
+    border: 2px solid #e0e0e0;
+    border-top-color: #6b4b6e;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+}

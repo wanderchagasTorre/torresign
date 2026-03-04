@@ -1,0 +1,21 @@
+// TorreSign UI — Ponto de entrada da biblioteca
+import './styles.css'
+export { default as ModeloEditor } from './components/ModeloEditor'
+export { default as CanvasA4 } from './components/CanvasA4'
+export { default as CamposPainel } from './components/CamposPainel'
+export { default as ControladorZoom } from './components/ControladorZoom'
+export { default as ControladorGrid } from './components/ControladorGrid'
+export { default as ControladorOrientacao } from './components/ControladorOrientacao'
+export { default as MenuContexto } from './components/MenuContexto'
+export { default as BarraInformacao } from './components/BarraInformacao'
+export { default as GridVisual } from './components/GridVisual'
+export { default as Rulers } from './components/Rulers'
+export { default as CampoElement } from './components/CampoElement'
+export { default as ConfiguradorCampo } from './components/ConfiguradorCampo'
+export { default as RetanguloElement } from './components/RetanguloElement'
+export { default as LinhaElement } from './components/LinhaElement'
+export { default as QRCodeComponent } from './components/QRCodeComponent'
+
+// Hooks
+export { default as useModeloEditor } from './hooks/useModeloEditor'
+export { useCopyPaste } from './hooks/useCopyPaste'
